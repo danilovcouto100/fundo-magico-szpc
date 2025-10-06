@@ -1,0 +1,124 @@
+body {
+    background-color: black;
+    color: darkred;
+    background-image:url('../images/loops.gif');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: 'press start', monospace;
+    font-size: 16px;
+    line-height: 1.4;
+    padding: 32px 24px;
+    border-radius: 8px;
+}
+
+header {
+    margin: 40px auto;
+    z-index: 99;
+    position: relative;
+    max-width: 700px;
+}
+
+.header h1 {
+    margin-bottom: 16px;
+    font-size: 48px;
+    text-align: center;
+}
+
+.header .subtitle {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 20px;
+}
+
+.container {
+    max-width: 1024px;
+    margin: 0 auto;
+    z-index: 99;
+    position: relative;
+}
+
+.card {
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 16px;
+    padding: 32px;
+    margin-bottom: 32px;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.card.header {
+    background-color: green;
+    margin-bottom: 32px;
+    font-size: 21px;
+    text-align: center;
+}
+
+.form-group textarea {
+    background-color: rgba(255, 255, 255, 0.05);
+    color: white;
+    width: 100%;
+    min-height: 120px;
+    padding: 16px;
+    border: 1px solid #474646;
+    border-radius: 8px;
+    font-size: 16px;
+    margin-bottom: 20px;    
+}
+
+.form-group textarea:focus {
+    outline: none;
+    border-color: darkred;
+}
+
+.form-group textarea::placeholder {
+    color: #a19e9e;
+}
+
+.form-group .btn-magic {
+    width: 100%;
+    padding: 16px 32px;
+    background: linear-gradient(90deg,red, black, darkred, #a19e9e 100%);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.form-group .btn-magic:hover {
+    transform: translateY(-2px);
+}
+
+preview-card {
+    display: none;
+}
+
+.code-grid {
+    display: flex;
+    gap: 24px;
+}
+
+.code-card {
+    background-color: rgba(33, 36, 42, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 16px;
+    padding: 24px;
+    width: 50%;
+}
+
+.code-title {
+    font-size: 20px;
+    margin-bottom: 16px;
+}
+
+.code-block {
+    background-color: rgba(10, 12, 16, 0.5);
+    color: rgb(255, 0, 0);
+    padding: 16px;
+    border-radius: 8px;
+    font-size: 14px;   
+    white-space: pre-wrap;
+    word-wrap: break-word;
+}
+/* Estilos para dispositivos móveis */
